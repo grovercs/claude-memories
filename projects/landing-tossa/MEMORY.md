@@ -1,1 +1,1 @@
-- [Landing Tossa](landing-tossa.md) — Landing page para negocio en Tossa de Mar. Ubicación en oficina: C:\Proyectos\antigravity\landing-tossa.
+- [Check sensitive data before push](check-sensitive-data-before-push.md) — Always verify .env and credentials are excluded before git push
