@@ -10,13 +10,12 @@ Write-Host '=== Claude Memory Sync — PULL ===' -ForegroundColor Cyan
 
 # 1. Pull desde GitHub
 Set-Location $repoRoot
-$pullOutput = git pull origin main 2>&1
+# Usar cmd para evitar que PS 5.1 trate stderr de git como error
+$pullOutput = cmd /c 'git pull origin main 2>&1'
 if ($LASTEXITCODE -ne 0) {
-    if ($pullOutput -notmatch 'Already up to date' -and $pullOutput -notmatch 'updating') {
-        Write-Warning ('Pull failed: ' + $pullOutput)
-        Write-Host 'Revisa la conexion a GitHub.'
-        exit 1
-    }
+    Write-Warning ('Pull failed. Output: ' + $pullOutput)
+    Write-Host 'Revisa la conexion a GitHub.'
+    exit 1
 }
 
 # 2. Copiar memorias del repo a cada proyecto local
