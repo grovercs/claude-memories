@@ -27,3 +27,11 @@ metadata:
 - Central repo `grovercs/claude-memories` on GitHub syncs Claude memories between home (Casa Vielha) and office (C:\Proyectos\antigravity\claude-memories).
 - `push-memory.ps1` and `pull-memory.ps1` handle the transfer. Designed for PowerShell 5.1 compatibility (no `"` inside `"`).
 - Run `pull` before starting work, `push` after finishing.
+
+**4. PENDIENTE: Sistema de Gestión de Especialidades (2026-05-23)**
+- Crear tabla `especialidades` en Supabase (migración SQL)
+- Crear página `Especialidades.tsx` siguiendo el patrón exacto de `TareasFrecuentes.tsx`
+- Actualizar `AltaTrabajadorModal.tsx` y `EditarTrabajadorModal.tsx` para leer especialidades dinámicamente desde Supabase en lugar de las hardcodeadas
+- Añadir ruta y enlace de navegación en `App.tsx` y `Layout.tsx`
+- Actualizar filtro de especialidades en `Trabajadores.tsx`
+- Plan completo guardado en: `C:\Users\Estacion\.claude\plans\quirky-doodling-stallman.md`
