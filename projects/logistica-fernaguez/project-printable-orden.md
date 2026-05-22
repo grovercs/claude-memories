@@ -22,3 +22,8 @@ metadata:
    - Active filter shows a removable chip below the page title on mobile.
 
 **Production commit:** `master@b359527` deployed via Netlify auto-deploy from GitHub.
+
+**3. Memory sync system set up (2026-05-22):**
+- Central repo `grovercs/claude-memories` on GitHub syncs Claude memories between home (Casa Vielha) and office (C:\Proyectos\antigravity\claude-memories).
+- `push-memory.ps1` and `pull-memory.ps1` handle the transfer. Designed for PowerShell 5.1 compatibility (no `"` inside `"`).
+- Run `pull` before starting work, `push` after finishing.
