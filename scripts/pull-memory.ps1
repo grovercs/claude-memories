@@ -56,5 +56,5 @@ foreach ($projDir in Get-ChildItem -Path $centralProjects -Directory) {
     }
 }
 
-Write-Host "`nDone! Updated $synced project(s) from remote." -ForegroundColor Cyan
-Write-Host "Your Claude memories are now in sync with this PC." -ForegroundColor Yellow
+Write-Host ('Done! Updated ' + $synced + ' project(s) from remote.') -ForegroundColor Cyan
+Write-Host 'Your Claude memories are now in sync with this PC.' -ForegroundColor Yellow
