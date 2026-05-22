@@ -1,0 +1,3 @@
+- [Perfil de usuario](user-profile-grover.md) — Grover Castellon, admin de Logística Fernaguez. Estilo directo, sin rodeos.
+- [Trabajar con este usuario](feedback-direct-approach.md) — Ser decisivo, no cambiar de enfoque sin bloqueo claro.
+- [Reporte imprimible y filtros](project-printable-orden.md) — Rediseño del reporte A4 y filtro por técnico, 2026-05-22.
