@@ -1,0 +1,1 @@
+- [L'Hostalet](lhostalet.md) — Web de L'Hostalet (hotel/hostal en el Val d'Aran). Proyecto pendiente de documentación detallada.
